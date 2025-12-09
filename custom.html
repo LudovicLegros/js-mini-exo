@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">bouton simple</a></li>
+            <li><a href="darkmode.html">darkmode</a></li>
+            <li><a href="spaceship.html">spaceship</a></li>
+            <li><a href="custom.html">bloc personnalisable</a></li>
+
+        </ul>
+    </nav>
+
+    <div >
+		<table id=table>
+			<tr>
+				<td rowspan="3">couleur de fond (rgb)</td>
+				<td>0<input type="range" min="0" max="255" step=5 name='colorR' value="0">255</td>
+				<td class="custom" rowspan="8" width="400">
+				    <h1 id="custom_text">Titre de test</h1>
+                </td>
+					
+			</tr>
+			<tr>
+				<td>0<input type="range" min="0" max="255" step=5 name='colorG' value="0">255</td>
+			</tr>
+			<tr>
+				<td>0<input type="range" min="0" max="255" step=5 name='colorB' value="0">255</td>
+			</tr>
+			<tr>
+				<td>padding</td>
+				<td>0<input type="range" name="padding" min="0" max="30" step=5 value="0">30</td>
+			</tr>
+			<tr>
+				<td>height</td>
+				<td>0<input type="range" min="5" max="200" name="height" step=50 value="0">200</td>
+			</tr>
+			<tr>
+				<td>width</td>
+				<td>0<input type="range" min="5" max="200" name="width" step=50 value="0">200</td>
+			</tr>
+			<tr>
+				<td>arrondi</td>
+				<td>0<input type="range" min="5" max="30" name="radius" step=5 value="0">30</td>
+			</tr>
+			<tr>
+				<td>rotation</td>
+				<td>0<input type="range" min="0" max="180" name="rotation" step=5 value="0">180</td>
+			</tr>	
+		</table>
+          
+	</div>
+    <script src="assets/js/scriptcustom.js"></script>
+</body>
+</html>

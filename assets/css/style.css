@@ -1,0 +1,68 @@
+nav ul{
+    display:flex;
+    list-style:none;
+    width: 100%;
+}
+
+nav li{
+    margin:1rem;
+}
+
+.btn_darkmode, .btn{
+    display:inline-block;
+    padding: 5px 15px;
+    border:1px solid black;
+    cursor:pointer;
+    margin:1rem;
+}
+
+.square{
+    height: 5rem;
+    width: 5rem;
+    border: 1px solid black;
+    margin-left: 1rem;
+    transition: 0.3s ease-in-out;
+}
+
+.darkmode{
+    background-color: black;
+    color:white;
+}
+
+#space{
+    background-image: url("../img/space.jpg");
+    background-size: 500px;
+    background-repeat: repeat;
+}
+
+#space nav a{
+    color:white
+}
+
+#xwing{
+    position:absolute;
+    height: 50px;
+    bottom:5px;
+    left:100px;
+}
+
+/* CUSTOM */
+#table {
+	border-collapse: collapse;
+}
+
+#table td {
+	border: 1px solid black;
+}
+.blue {
+	color: blue;
+}
+
+.custom{
+    text-align: center;
+}
+
+h1 {
+	transition: all 1s;
+    margin: auto;
+}
